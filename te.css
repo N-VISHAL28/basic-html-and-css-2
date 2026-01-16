@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(234, 0, 255);
+   
+   
+}
+div{
+    width: 600px;
+    height: 100px;
+    background-image: url(img1.jpg);
+
+}
+img{
+    mix-blend-mode: darke;
+}
